@@ -1,0 +1,54 @@
+{
+  "sensors": [
+    {
+      "id": "sensor-001",
+      "name": "温湿度传感器1",
+      "zone": "生产车间一",
+      "slaveId": 1,
+      "ip": "192.168.1.101",
+      "port": 502
+    },
+    {
+      "id": "sensor-002",
+      "name": "温湿度传感器2",
+      "zone": "生产车间二",
+      "slaveId": 1,
+      "ip": "192.168.1.102",
+      "port": 502
+    },
+    {
+      "id": "sensor-003",
+      "name": "温湿度传感器3",
+      "zone": "仓储区域",
+      "slaveId": 2,
+      "ip": "192.168.1.103",
+      "port": 502
+    },
+    {
+      "id": "sensor-004",
+      "name": "温湿度传感器4",
+      "zone": "组装车间",
+      "slaveId": 1,
+      "ip": "192.168.1.104",
+      "port": 502
+    },
+    {
+      "id": "sensor-005",
+      "name": "温湿度传感器5",
+      "zone": "检测区域",
+      "slaveId": 1,
+      "ip": "192.168.1.105",
+      "port": 502
+    },
+    {
+      "id": "sensor-006",
+      "name": "温湿度传感器6",
+      "zone": "包装区域",
+      "slaveId": 1,
+      "ip": "192.168.1.106",
+      "port": 502
+    }
+  ],
+  "reportUrl": "http://localhost:8080/api/sensor-data/batch",
+  "pollInterval": "10s"
+}

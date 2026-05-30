@@ -1,0 +1,15 @@
+#!/bin/sh
+# Maven Wrapper script
+# This script downloads Maven if not installed and runs the build
+
+set -e
+
+MAVEN_PROJECTBASEDIR="$(cd "$(dirname "$0")" && pwd)"
+MAVEN_WRAPPER_JAR="$MAVEN_PROJECTBASEDIR/.mvn/wrapper/maven-wrapper.jar"
+
+if [ -f "$MAVEN_WRAPPER_JAR" ]; then
+    exec java $MAVEN_OPTS -jar "$MAVEN_WRAPPER_JAR" "$@"
+else
+    echo "Maven wrapper JAR not found: $MAVEN_WRAPPER_JAR"
+    exit 1
+fi
